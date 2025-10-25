@@ -1,0 +1,192 @@
+
+
+body {
+ 
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: 400;
+  margin-left: 3;
+  background-color: #c5cae9 !important;
+  padding-left: 30px!important; 
+  padding-right: 30px !important ;
+  
+ }
+
+.navbar1 {
+background-color:#1a1b57 !important ;
+}
+
+.nav-item {
+  padding-left: 160px;
+}
+
+.nav-link{
+color: white  !important ;
+ }
+
+.navbar-brand{
+color: white  !important ;
+padding-left: 80px;
+font-family: 'Times New Roman', Times, serif;
+font-size: 25px !important;
+ }
+
+h1 {
+    color: #03045e;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 70px;
+    -webkit-text-stroke-color: #03045e;
+    -webkit-text-stroke-width: 2px;
+    padding-top: 100px;
+    padding-bottom: 20px;
+}
+
+
+a2{
+  color: white;
+  font-size:35px;
+  font-family:'Times New Roman', Times, serif;
+
+
+}
+a3 {
+    color:  rgb(255, 255, 255);
+  font-size:25px;
+  font-family: 'Times New Roman', Times, serif;
+      -webkit-text-stroke-color: #ffffff;
+    -webkit-text-stroke-width: 0.5px;
+}
+
+li {
+   color: white;
+  font-size:22px;
+  font-family:'Times New Roman', Times, serif;
+}
+
+a4{
+  color: #ffffff;
+  font-size:35px;
+  font-family:'Times New Roman', Times, serif;
+ -webkit-text-stroke-color: #ffffff;
+    -webkit-text-stroke-width: 1px;
+
+}
+
+a6 {
+ color: #ffffff;
+  font-size:25px;
+  font-family:'Times New Roman', Times, serif;
+    -webkit-text-stroke-color: #ffffff;
+    -webkit-text-stroke-width: 0.6px;
+
+}
+
+#seccio1 {
+  width: 98%;
+  background-color: #03045e;
+  margin: 10px 10px;
+  padding: 1px 30px;
+  border-radius: 20px;
+  text-align: justify;
+  background-image: url(https://portaldexativa.es/wp-content/uploads/2024/07/dreamhack.jpg);;
+}
+
+#seccio2 {
+  width: 98%;
+  background-color: #1a1b57;
+  margin: 10px 10px;
+  padding: 1px 30px;
+  border-radius: 20px;
+  text-align: center;
+
+}
+
+#seccio3 {
+  width: 98%;
+  background-color: #03045e;
+  margin: 10px 10px;
+  padding: 1px 30px;
+  border-radius: 20px;
+  text-align: justify;
+  background-image: url(https://www.clarin.com/img/2022/08/25/VdG8zb_WfF_0x750__2.jpg#1661463838986);
+  
+}
+
+#seccio4 {
+   width: 98%;
+  background-color: #1a1b57;
+  margin: 10px 10px;
+  padding: 1px 30px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.text {
+    max-width: 600px; 
+    text-align: justify;
+    color: white;
+    opacity: 1;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#seccio5 {
+   width: 98%;
+  background-color: rgba(54, 113, 240, 0.5);
+  margin: 10px 10px;
+  padding: 1px 30px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.seccioconcurs {
+    text-align: center;
+    margin: 20px 0;
+    color: white;
+}
+
+.contingutgeneral {
+    display: flex;
+    align-items: flex-start; 
+    gap: 30px; 
+    justify-content: center; 
+    margin-top: 60px;
+}
+
+.formulari {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+p{
+  color: rgb(255, 255, 255);
+  font-size: 22px;
+  line-height: 1.8;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.card{
+  background-color:  #c5cae9 !important;
+  text-align: center !important;
+  color: #1a1b57 !important;
+   font-family: 'Times New Roman', Times, serif !important;
+   font-size: 20px;
+}
+
+.card-title {
+  color: #03045e !important; 
+  font-weight: bold;
+}
+
+.card-text {
+  color: #03045e;
+}
+
+.btn.btn-outline-success:hover {
+  background-color: #03045e !important; 
+  border-color: #03045e !important;
+  color: white !important;
+  transition: background-color 0.3s ease;
+}
